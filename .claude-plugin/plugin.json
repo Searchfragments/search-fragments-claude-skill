@@ -1,0 +1,13 @@
+{
+  "name": "search-fragments-claude-skill",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that checks notes and drafts with Search Fragments before saving or shipping.",
+  "author": {
+    "name": "Search Fragments",
+    "email": "hello@searchfragments.com",
+    "url": "https://searchfragments.com"
+  },
+  "homepage": "https://github.com/Searchfragments/search-fragments-claude-skill",
+  "license": "MIT",
+  "keywords": ["search-fragments", "notes", "markdown", "research"]
+}

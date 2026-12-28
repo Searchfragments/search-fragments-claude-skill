@@ -1,0 +1,15 @@
+{
+  "name": "search-fragments-claude-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code skill that checks Markdown notes and drafts with Search Fragments before saving or shipping.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check-notes.mjs"
+  }
+}
