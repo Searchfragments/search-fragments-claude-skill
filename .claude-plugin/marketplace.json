@@ -1,0 +1,17 @@
+{
+  "name": "search-fragments",
+  "owner": {
+    "name": "Search Fragments",
+    "email": "hello@searchfragments.com",
+    "url": "https://searchfragments.com"
+  },
+  "description": "Search Fragments marketplace for the Claude Code notes check skill.",
+  "plugins": [
+    {
+      "name": "search-fragments-claude-skill",
+      "source": "./",
+      "description": "Claude Code plugin that checks notes and drafts with Search Fragments before saving or shipping.",
+      "version": "0.1.0"
+    }
+  ]
+}
