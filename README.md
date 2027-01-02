@@ -1,6 +1,6 @@
 # Search Fragments Claude Code skill
 
-[![GitHub stars](https://img.shields.io/github/stars/Searchfragments/search-fragments-claude-skill?style=social)](https://github.com/Searchfragments/search-fragments-claude-skill/stargazers) [![Free at searchfragments.com](https://img.shields.io/badge/free-searchfragments.com-2f6fed)](https://searchfragments.com)
+[![Free at searchfragments.com](https://img.shields.io/badge/free-searchfragments.com-2f6fed)](https://searchfragments.com)
 
 Cross-check answers and research in one place: fact-check a document, an AI or agent answer, or a half-memory against every source, with sources.
 
